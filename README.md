@@ -7,7 +7,7 @@
  ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚══════╝ ╚═════╝ ╚══════╝
 ```
 
-I'm a backend developer👋 I work mostly with Java and Spring Boot.
+Hei👋 I'm a backend developer. I work mostly with Java and Spring Boot.
 Right now I'm at an IoT company, working on sensor data for smart farms.
 
 On the side I built [WattPilot](https://www.wattpilot.dev). It looks at
