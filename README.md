@@ -1,16 +1,20 @@
-## Hi there 👋
+```
+ ██████╗██╗  ██╗ █████╗ ███╗   ██╗███████╗███████╗██╗   ██╗██╗     
+██╔════╝██║  ██║██╔══██╗████╗  ██║██╔════╝██╔════╝██║   ██║██║     
+██║     ███████║███████║██╔██╗ ██║███████╗█████╗  ██║   ██║██║     
+██║     ██╔══██║██╔══██║██║╚██╗██║╚════██║██╔══╝  ██║   ██║██║     
+╚██████╗██║  ██║██║  ██║██║ ╚████║███████║███████╗╚██████╔╝███████╗
+ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚══════╝ ╚═════╝ ╚══════╝
+```
 
-<!--
-**0xchanseul/0xchanseul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a backend developer. I work mostly with Java and Spring Boot.
+Right now I'm at an IoT company, working on sensor data for smart farms.
 
-Here are some ideas to get you started:
+On the side I built [WattPilot](https://www.wattpilot.dev). It looks at
+Norway's hourly electricity prices and picks the cheapest time to charge
+your EV. Backend in Spring Boot, frontend in React, running on Azure.
+Code: https://github.com/0xchanseul/wattpilot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Other things I use a lot: PostgreSQL, InfluxDB, Kafka, Docker, nginx, Linux.
+
+Email me at chanseulkim413@gmail.com
