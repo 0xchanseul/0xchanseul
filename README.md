@@ -15,6 +15,6 @@ Norway's hourly electricity prices and picks the cheapest time to charge
 your EV. Backend in Spring Boot, frontend in React, running on Azure.
 Code: https://github.com/0xchanseul/wattpilot
 
-Other things I use a lot: PostgreSQL, InfluxDB, Kafka, Docker, nginx, Linux.
+Other things I use a lot: PostgreSQL, InfluxDB, MQTT, Kafka, Docker, nginx, Linux.
 
 Email me at chanseulkim413@gmail.com
