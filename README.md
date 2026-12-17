@@ -18,5 +18,5 @@ Code: https://github.com/0xchanseul/wattpilot
 
 Other things I use a lot: REST APIs, PostgreSQL, InfluxDB, MQTT, Kafka, Docker, nginx, Linux.
 
-Email me at chanseulkim413@gmail.com
+Email me at chanseulkim413@gmail.com  
 Thank you!
